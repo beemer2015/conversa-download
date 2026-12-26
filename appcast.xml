@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Conversa</title>
+    <link>https://github.com/beemer2015/conversa-download</link>
+    <description>New versions of Conversa</description>
+    <language>en</language>
+    <sparkle:bundleIdentifier>com.adityaparameswaran.conversa</sparkle:bundleIdentifier>
+    <item>
+      <title>Conversa 1.1</title>
+      <pubDate>Sat, 26 Dec 2026 02:40:31 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[- A new icon: a coffee cup that’s also a speech bubble.
+- New versions now come to you on the Mac: a card on the Today page says when there’s one, and a click on Update installs it.
+- Settings shows which version you have, and can look for a newer one at any time.
+]]></description>
+      <enclosure url="https://github.com/beemer2015/conversa-download/releases/download/v1.1/Conversa-for-Mac.zip" length="7868290" type="application/octet-stream" sparkle:edSignature="FdQ/y5ZnhSn8SERGY60t2Fp+ZZ0VFK73lX0FORwLnwFleQZRBWmgHSx//9GWPwu7gJgdWbaWCpQPTREM9rNVDQ=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: iWe1QQOGgFXKURLpItJ2WF6D5opLmFoz8zcGAO+fHdvbv57BiIjJFbMEqRt8b6KuvUHrIvrhAgwqUkULiAT3Cg==
+length: 1599
+-->
